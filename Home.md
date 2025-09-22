@@ -1,9 +1,9 @@
-Welcome to the Asl-translation- wiki!
+# Welcome to the Asl-translation- wiki!
 
 To do this project, we're going to be dividing the work into 4 sprints. In the first sprint, we're going to focus on the website for the first lesson and camera input with body detection. Then we can begin developments to input the ASL. The second sprint will be to finish the first lesson with the ABCs, that is letters without motion, then develop the motion capture of ASL to do some words with the hand fingers. Third sprint is about adding near face motion and adding a new lesson for the new words that we can do. Fourth sprint is adding any more words or lessons that we want to make and adding a feature for meeting with a professional for a one-on-one practice to practice sign language that they know when the user is more intermediate to advanced level.  
 
 
-Sprint idea 1:  database + camera (ABCs) + setup of code 
+## Sprint idea 1:  database + camera (ABCs) + setup of code 
 
 Scrum master: Tiare 
 
@@ -14,7 +14,7 @@ Developer Camera: Tiare
 Developer Frontend Setup: Desiree 
 
 
-Sprint idea 2: motion + Front website/webapp + add words/lesson 
+## Sprint idea 2: motion + Front website/webapp + add words/lesson 
 
 Scrum master: Thaddeus 
 
@@ -25,7 +25,7 @@ Developer database: Thaddeus
 Developer Frontend Setup: Desiree 
 
 
-Sprint Idea 3: motion (near face) + add more words/lesson + front website update 
+## Sprint Idea 3: motion (near face) + add more words/lesson + front website update 
 
 Scrum master: Desiree 
 
@@ -36,7 +36,7 @@ Developer database: Desiree
 Developer Frontend Setup: Thaddeus 
 
 
-Sprint idea 4: Debug/review + front website update + One on One 
+## Sprint idea 4: Debug/review + front website update + One on One 
 
 Scrum master: Thaddeus 
 
@@ -55,12 +55,11 @@ Major milestones could include interface completion, ABCs motion capture complet
 
 Initial Work that will enable us to work quickly will be choosing a concrete interface design, making a detailed workflow, organizing our toolkits, designing the backend, designing the database, and choosing the ASL signs for the lessons. 
 
-Gantt Chart 
+## Gantt Chart 
+https://www.canva.com/design/DAGzNV9BQrU/fSlYnrs8jm1TSZaXlO17kA/view?utm_content=DAGzNV9BQrU&utm_campaign=designshare&utm_medium=link&utm_source=viewer
 
-![alt](https://www.canva.com/design/DAGzNV9BQrU/fSlYnrs8jm1TSZaXlO17kA/view?utm_content=DAGzNV9BQrU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he6466c3f62)
 
-
-Reference 
+## Reference 
 
 Moryossef, A. (n.d.). sign.Translate. Sign translate. https://sign.mt/?lang=en. https://github.com/sign/translate  
 
